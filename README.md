@@ -26,8 +26,9 @@ Buka `materi-02/index.html` di browser. Gunakan data dummy saat mengisi formulir
 | Buka jadwal workshop | Tabel menampilkan tiga sesi. |
 | Masukkan email salah atau kosongkan persetujuan | Validasi bawaan browser menahan pengiriman. |
 | Lengkapi formulir dan kirim | `terima-kasih.html` terbuka dan data pendaftaran dikirim melalui query string. |
+| Putar lalu jeda audio dan video pendek | Kedua media lokal dapat diputar dan dijeda. |
 
-[Soal Materi 02](materi-02/README.md) · [Bukti tampilan](materi-02/bukti/tampilan.png)
+[Soal Materi 02](materi-02/README.md) · [Bukti tampilan](materi-02/bukti/tampilan.png) · [Sumber dan bukti media](materi-02/bukti/README.md#sumber-dan-lisensi-media)
 
 ## Materi 03 — Kartu profil mentor
 

@@ -21,6 +21,15 @@ Simpan bukti aktual pengerjaan peserta dengan nama `tampilan.png` di folder ini.
 
 - **Hasil Uji 2 (Validasi Form dan Halaman Konfirmasi):** Formulir pendaftaran memiliki validasi untuk seluruh input wajib, yaitu `text`, `email`, `select`, `radio`, dan `checkbox`. Setelah data diisi dengan benar, formulir akan mengarahkan pengguna ke halaman `terima-kasih.html` untuk menampilkan ringkasan pendaftaran.
 
+## Sumber dan lisensi media
+
+| Aset | Pembuat dan sumber | Lisensi |
+| --- | --- | --- |
+| Video latihan coding, sekitar 12 detik | Matias Mango, [Close Up View of a Man Doing Computer Programming](https://www.pexels.com/video/close-up-view-of-a-man-doing-computer-programming-6330779/) | [Pexels License](https://www.pexels.com/license/) |
+| Audio ketikan keyboard, sekitar 12 detik | Raymangold22, [Typing - Model M 1986](https://commons.wikimedia.org/wiki/File:Typing_-_Model_M_1986.ogg) | [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+Cuplikan ini digunakan sebagai ilustrasi suasana latihan coding. Lihat [bukti pemutar video](video.png) dan [bukti pemutar audio](audio.png).
+
 ## Bukti Tampilan
 
 Berikut adalah screenshot hasil pengerjaan halaman workshop:
