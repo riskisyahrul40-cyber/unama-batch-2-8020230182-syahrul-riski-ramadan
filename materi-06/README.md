@@ -1,80 +1,39 @@
+# Materi 06 · Tailwind CSS lanjutan
 
-# Materi 06 · Tailwind CSS Lanjutan
+**Proyek — Form pendaftaran bertema terang dan gelap.** Buat form nama, email, pilihan kelas, serta checkbox persetujuan.
 
-## Proyek: Form Pendaftaran Tema Terang dan Gelap
+- Gunakan `@tailwindcss/forms`. Definisikan minimal dua token warna di `@theme` dan gunakan token tersebut pada komponen.
+- Gunakan varian `hover:`, `focus-visible:` pada elemen yang relevan, `invalid:` pada input email, serta `disabled:` pada satu pilihan yang kuotanya penuh. Sediakan pesan bantuan di dekat input email.
+- Gunakan `@custom-variant dark` berbasis class dan `dark:` pada latar, teks, dan bidang form. Pengujian boleh dilakukan dengan menambah atau menghapus class `dark` pada elemen `html`. Tombol pengalih tema bersifat opsional.
 
-Membuat halaman form pendaftaran kelas menggunakan Tailwind CSS v4 dengan dua pilihan tema, yaitu terang dan gelap.
+**Uji.** Kedua tema terbaca, fokus terlihat saat menekan Tab, opsi penuh tidak bisa dipilih, dan email yang salah mendapat gaya invalid.
 
-Form terdiri dari:
-- Nama lengkap.
-- Alamat email.
-- Pilihan kelas.
-- Checkbox persetujuan.
-- Tombol kirim pendaftaran.
+## File yang dibuat
 
-## Teknologi dan konsep yang digunakan
+package.json, package-lock.json, src/index.html, src/input.css
 
-- Tailwind CSS v4.
-- Plugin @tailwindcss/forms.
-- Custom color menggunakan @theme.
-- Custom variant dark berbasis class.
-- Hover variant.
-- Focus-visible variant.
-- Invalid variant.
-- Disabled variant.
-- Dark mode pada latar, teks, dan input.
-- JavaScript untuk tombol pengalih tema.
+## Panduan pengerjaan
 
-## Struktur folder
-
-```text
-materi-06/
-├── README.md
-├── package.json
-├── package-lock.json
-├── contoh-output.md
-├── src/
-│   ├── index.html
-│   ├── input.css
-│   └── output.css
-└── bukti/
-    ├── README.md
-    ├── tampilan.png
-    ├── tampilan-dark.png
-    └── tampilan-invalid.png
-```
+1. Salin pola setup Tailwind dari materi-6, termasuk plugin forms.
+2. Buat token warna, susun field, dan terapkan state variants.
+3. Definisikan varian dark berbasis class dan uji dengan menambah serta menghapus class dark pada html.
 
 ## Cara menjalankan
 
-1. Buka terminal pada folder materi-06.
-2. Jalankan perintah npm ci.
-3. Jalankan npm start.
-4. Biarkan proses Tailwind watcher berjalan.
-5. Buka src/index.html menggunakan browser.
-6. Uji mode terang dan mode gelap menggunakan tombol pengalih tema.
+Dari folder tugas, jalankan `npm ci` lalu `npm start`. Biarkan watcher aktif dan buka `src/index.html` setelah `src/output.css` terbentuk.
 
-Untuk membuat build CSS akhir, jalankan:
-
-npm run build
+Lihat [contoh output](contoh-output.md) untuk membandingkan hasil.
 
 ## Skenario testing
 
-| No. | Langkah Pengujian | Hasil yang Diharapkan | Hasil Aktual |
-|---|---|---|---|
-| 1 | Buka tanpa class dark | Halaman menggunakan tema terang | Sesuai, mode terang tampil |
-| 2 | Aktifkan class dark | Latar, teks, dan input berubah menjadi tema gelap | Sesuai, mode gelap tampil |
-| 3 | Tekan tombol Tab | Ring fokus terlihat pada elemen form | Sesuai, ring fokus terlihat |
-| 4 | Isi email dengan andi@ | Input email mendapatkan gaya invalid | Sesuai, input mendapatkan penanda invalid |
-| 5 | Pilih kelas React penuh | Pilihan tidak dapat diaktifkan | Sesuai, pilihan dalam kondisi disabled |
+| No. | Langkah | Hasil yang diharapkan | Hasil aktual |
+| --- | --- | --- | --- |
+| 1 | Tanpa class dark | mode terang. | Isi setelah diuji |
+| 2 | Dengan class dark | mode gelap pada label, latar, dan input. | Isi setelah diuji |
+| 3 | Tekan Tab | ring fokus terlihat. | Isi setelah diuji |
+| 4 | Isi andi@ | input email memakai gaya invalid. | Isi setelah diuji |
+| 5 | Pilih kelas penuh | pilihan tidak bisa diaktifkan. | Isi setelah diuji |
 
 ## Bukti pengumpulan
 
-Bukti pengerjaan tersedia di folder bukti.
-
-- [Screenshot utama](bukti/tampilan.png)
-- [Screenshot mode gelap](bukti/tampilan-dark.png)
-- [Screenshot email invalid](bukti/tampilan-invalid.png)
-
-## Kesimpulan
-
-Form pendaftaran berhasil dibuat menggunakan Tailwind CSS v4 dengan menerapkan plugin forms, custom color, state variants, serta custom dark variant. Halaman menyediakan tema terang dan gelap serta validasi tampilan input.
+Simpan bukti aktual di `bukti/tampilan.png`. Catat minimal dua hasil uji aktual di README utama, lalu tautkan ke bukti tersebut.
